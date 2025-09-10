@@ -1,0 +1,26 @@
+{
+  "studies": [
+    {
+      "id": "1",
+      "name": "Pain Management Clinical Trial",
+      "protocol": "CT-2024-001",
+      "instrument": "Visual Analog Pain Scale",
+      "languages": ["English-US", "Spanish-ES", "French-FR", "German-DE"],
+      "outcome": "success",
+      "description": "A comprehensive study evaluating pain management effectiveness across multiple patient demographics.",
+      "expectedParticipants": 450,
+      "studyPhase": "Phase III"
+    },
+    {
+      "id": "2",
+      "name": "Depression Assessment Study",
+      "protocol": "DS-2024-002", 
+      "instrument": "Patient Health Questionnaire (PHQ-9)",
+      "languages": ["English-US", "Spanish-ES", "Portuguese-BR"],
+      "outcome": "discrepancy",
+      "description": "Longitudinal study assessing depression severity and treatment response using standardized questionnaires.",
+      "expectedParticipants": 280,
+      "studyPhase": "Phase II"
+    }
+  ]
+}
